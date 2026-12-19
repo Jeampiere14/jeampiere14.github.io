@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jeampiere Rojas Gárate</title>
+<meta name="description" content="Portafolio de Jeampiere Rojas Gárate: soporte TI, redes y ciberseguridad. Trayectoria, proyectos y contacto.">
+<meta property="og:title" content="Jeampiere Rojas Gárate">
+<meta property="og:description" content="Portafolio de Jeampiere Rojas Gárate: soporte TI, redes y ciberseguridad. Trayectoria, proyectos y contacto.">
+<meta property="og:image" content="https://jeampiere14.github.io/foto.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2306151c'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-size='16' font-weight='bold' fill='%237fe0c6'%3EJR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#06151c;--deep:#030c11;--panel:#0d2a33;--line:#24505a;--ink:#eef7f5;--soft:#a9c6c5;--mint:#7fe0c6;--hot:#ff8f6b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:32px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,38px);font-weight:800;margin-bottom:28px}
+h3{font-size:21px;font-weight:700;line-height:1.25}
+p{margin:0;max-width:66ch}
+a{color:var(--mint);text-underline-offset:4px}
+a:focus-visible,button:focus-visible,.shots:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+img{display:block;max-width:100%}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;border:2px solid var(--mint);background:none;color:var(--mint);font:600 16px "Red Hat Text",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.hot{background:var(--hot);border-color:var(--hot);color:#2a0d03}
+.btn:hover{filter:brightness(1.12)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+.hero{position:relative;background:var(--deep);min-height:min(660px,92vh);display:flex;align-items:center;overflow:hidden}
+.hero img{position:absolute;right:0;top:0;width:62%;height:100%;object-fit:cover;object-position:50% 20%;-webkit-mask:linear-gradient(90deg,#0000,#000 32%);mask:linear-gradient(90deg,#0000,#000 32%)}
+.hero div.txt{position:relative;width:100%;max-width:1240px;margin:auto;padding:48px max(5vw,20px)}
+.hero h1{font-size:clamp(40px,5.6vw,68px);font-weight:800;max-width:9ch}
+.hero .rol{font-size:clamp(18px,2vw,22px);color:var(--mint);font-weight:500;margin:18px 0 12px;max-width:26ch}
+.hero .sub{color:var(--soft);max-width:36ch;margin-bottom:28px}
+
+.wrap{max-width:1240px;margin:auto;padding:72px max(5vw,20px);display:grid;grid-template-columns:210px minmax(0,1fr);gap:clamp(32px,6vw,88px)}
+aside{position:sticky;top:40px;align-self:start}
+aside nav{display:grid}
+aside nav a{color:var(--soft);text-decoration:none;font-weight:500;padding:10px 0;display:flex;align-items:center;gap:12px}
+aside nav a::before{content:"";width:22px;height:2px;background:var(--line);transition:width .2s}
+aside nav a:hover,aside nav a.on{color:var(--ink)}
+aside nav a.on::before{width:44px;background:var(--hot)}
+section{margin-bottom:88px}
+main section:last-child{margin-bottom:0}
+#sobre-mi p{font-size:clamp(18px,2vw,21px);line-height:1.55}
+#sobre-mi p+p{margin-top:16px;color:var(--soft);font-size:17px}
+
+ol.via{list-style:none;margin:0;padding:0}
+ol.via>li{position:relative;display:grid;grid-template-columns:128px minmax(0,1fr);gap:0 52px;padding-bottom:40px}
+ol.via>li::before{content:"";position:absolute;left:153px;top:8px;bottom:-8px;width:3px;background:var(--line)}
+ol.via>li:last-child{padding-bottom:0}ol.via>li:last-child::before{display:none}
+ol.via>li::after{content:"";position:absolute;left:146px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:4px solid var(--mint)}
+ol.via>li.top::after{background:var(--hot);border-color:var(--hot)}
+.f{color:var(--soft);font-size:15px;padding-top:2px}
+.c{color:var(--mint);font-weight:500}
+ul{margin:10px 0 0;padding-left:20px;max-width:66ch}ul li{margin:5px 0}ul li::marker{color:var(--line)}
+.sello{display:inline-block;margin-top:14px;background:var(--hot);color:#2a0d03;font-weight:600;padding:8px 14px;border-radius:8px}
+
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;font-size:14px;color:var(--mint)}
+.tags span{border:1px solid var(--line);border-radius:6px;padding:3px 10px}
+.juego{background:var(--panel);border-radius:14px;overflow:hidden;margin-bottom:20px}
+.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--line) var(--panel)}
+.shots img{flex:0 0 86%;scroll-snap-align:start;aspect-ratio:16/9;object-fit:cover}
+.in{padding:26px}
+.in p{color:var(--soft);margin-top:10px}.in>a{display:inline-block;margin-top:14px;font-weight:600}
+.mid{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.mid button{width:44px;height:44px;border-radius:8px;border:1px solid var(--line);background:none;color:var(--ink);font-size:20px;cursor:pointer}
+.trio{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.trio .in{background:var(--panel);border-radius:14px}.trio .in:first-child{grid-column:1/-1;background:#12443f}
+
+dl{margin:0;display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr)}
+dt,dd{padding:14px 0;border-top:1px solid var(--line);margin:0}
+dt{font-weight:600;color:var(--mint);padding-right:20px}dd span{color:var(--soft);display:block;font-size:16px}
+
+#contacto{position:relative;background:var(--deep);overflow:hidden}
+#contacto img{position:absolute;right:0;top:0;width:66%;height:100%;object-fit:cover;object-position:50% 25%;-webkit-mask:linear-gradient(90deg,#0000,#000 40%);mask:linear-gradient(90deg,#0000,#000 40%)}
+#contacto .txt{position:relative;max-width:1240px;margin:auto;padding:96px max(5vw,20px)}
+#contacto h2{max-width:12ch;margin-bottom:14px}
+#contacto p{max-width:34ch;color:var(--soft);margin-bottom:22px}
+#contacto .mail{font-size:18px;font-weight:600;color:var(--ink);overflow-wrap:anywhere;margin-bottom:18px;max-width:none}
+.redes{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:22px}.redes a{padding:10px 0;font-weight:500}
+footer{background:var(--deep);color:var(--soft);font-size:14px;padding:20px max(5vw,20px);border-top:1px solid var(--line)}
+
+@media(max-width:900px){
+ .wrap{grid-template-columns:minmax(0,1fr);padding-block:20px 64px;gap:36px}
+ aside{position:static;border-bottom:1px solid var(--line)}
+ aside nav{display:flex;overflow-x:auto;gap:22px}aside nav a{flex:none;padding:13px 0}aside nav a::before{display:none}aside nav a.on{color:var(--soft)}
+}
+@media(max-width:640px){
+ .hero,#contacto{display:block;min-height:0}
+ .hero img,#contacto img{position:static;width:100%;height:auto;aspect-ratio:1.1;-webkit-mask:linear-gradient(#000 72%,#0000);mask:linear-gradient(#000 72%,#0000)}
+ .hero .txt{padding-block:0 40px!important;margin-top:-28px!important}
+ #contacto .txt{padding-block:0 48px}
+ section{margin-bottom:64px}
+ ol.via>li{display:block;padding-left:34px}ol.via>li::before{left:7px}ol.via>li::after{left:0}
+ .trio,dl{grid-template-columns:minmax(0,1fr)}dt{padding-bottom:0}dd{border:0;padding-top:2px}
+ .in{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="foto.jpg" alt="Retrato de Jeampiere Rojas Gárate con terno gris y lentes" width="900" height="768">
+  <div class="txt">
+    <h1>Jeampiere Rojas Gárate</h1>
+    <p class="rol">Soporte TI, redes y ciberseguridad</p>
+    <p class="sub">Estudiante de 10.º ciclo de Ingeniería de Sistemas e Informática en la UTP. Arequipa, Perú.</p>
+    <div class="row"><a class="btn hot" href="#contacto">Contáctame</a><a class="btn" href="#trayectoria">Ver trayectoria</a></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <aside><nav aria-label="Secciones">
+    <a href="#sobre-mi">Sobre mí</a><a href="#trayectoria">Trayectoria</a><a href="#proyectos">Proyectos</a><a href="#formacion">Formación</a><a href="#habilidades">Habilidades</a><a href="#contacto">Contacto</a>
+  </nav></aside>
+  <main>
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>Llevo internet desde el poste hasta la casa del cliente, configuro los equipos y resuelvo la falla cuando algo no conecta. Eso hice en mis prácticas para Claro, donde aprobé la evaluación de Técnico 1.</p>
+      <p>Trabajo desde 2020 en atención al cliente y operaciones, así que sé escuchar un problema y explicarlo en simple. También enseño programación y hacking ético para principiantes en mi canal, Jedam Hacks. Busco crecer en soporte TI, redes y seguridad de la información.</p>
+    </section>
+
+    <section id="trayectoria">
+      <h2>Trayectoria</h2>
+      <ol class="via">
+        <li class="top"><div class="f">Jun. – set. 2026</div><div><h3>Asistente de Sistemas, prácticas</h3><div class="c">HEMA Technology, contratista de Claro</div>
+          <ul><li>Instalación de cableado desde el poste exterior hasta el domicilio, para internet y TV por cable.</li><li>Configuración de equipos de internet y de cable.</li><li>Soporte técnico y solución de fallas de conexión y señal.</li><li>Desempeño calificado como sobresaliente en la constancia de prácticas.</li></ul>
+          <div class="sello">Evaluación de Técnico 1 de Claro, aprobada</div></div></li>
+        <li><div class="f">Jul. 2025 – hoy</div><div><h3>Asesor de Experiencia</h3><div class="c">Cineplanet, Real Plaza Arequipa</div>
+          <ul><li>Atención al cliente y solución de incidencias en el momento.</li></ul></div></li>
+        <li><div class="f">Ene. – mar. 2025</div><div><h3>Auxiliar de Rampa</h3><div class="c">Talma Servicios Aeroportuarios</div>
+          <ul><li>Operaciones en plataforma con protocolos estrictos de seguridad y tiempos ajustados.</li></ul></div></li>
+        <li><div class="f">Jun. 2024 – ene. 2025</div><div><h3>Asistente de Gerencia</h3><div class="c">Jedam Corporación</div>
+          <ul><li>Soporte a gerencia, documentación interna y control de inventario con kardex en Excel.</li></ul></div></li>
+        <li><div class="f">Dic. 2020 – may. 2024</div><div><h3>Asistente Administrativo y Atención al Cliente</h3><div class="c">Rogadifer, distribuciones ferreteras</div>
+          <ul><li>Facturación, orden documental y atención presencial y telefónica.</li></ul></div></li>
+      </ol>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <article class="juego">
+        <div class="shots" id="shots" tabindex="0" role="group" aria-label="Capturas del juego El Diario de una Oruga">
+          <img src="juego-1.jpg" alt="Portada del juego El Diario de una Oruga"><img src="juego-2.jpg" alt="Nivel del invernadero con puentes y esferas de colores"><img src="juego-3.jpg" alt="Jardín con árboles de colores"><img src="juego-4.jpg" alt="Nivel de combate en una cueva iluminada">
+        </div>
+        <div class="in">
+          <div class="mid"><h3>El Diario de una Oruga</h3><div class="row" style="flex:none;flex-wrap:nowrap"><button id="prev" aria-label="Captura anterior">←</button><button id="next" aria-label="Captura siguiente">→</button></div></div>
+          <p>Videojuego 2D hecho en equipo (The Six Little Paws) en el Game Lab 7.0 de la UTP, sobre la base Threadbare. Participé en mecánicas, diálogos, documento de diseño, tráiler y presentación final.</p>
+          <div class="tags"><span>Godot</span><span>GDScript</span><span>GitHub Projects</span></div>
+          <a href="https://studio.endlessstudios.com/games/El-Diario-de-una-Oruga/">Ver el juego</a>
+        </div>
+      </article>
+      <div class="trio">
+        <article class="in"><h3>Jedam Hacks</h3><p>Mi canal educativo: Java, Git y GitHub, desarrollo web, Kali Linux y hacking ético para quienes empiezan. Más de 30 videos y Shorts, del guion a la edición.</p><a href="https://www.youtube.com/channel/UCTi5TAU3HB1DygdvsNQm7Sg">Ver el canal en YouTube</a></article>
+        <article class="in"><h3>Servicios Generales</h3><p>Tienda web con catálogo, carrito con cupones, cotizadores en tiempo real y modo oscuro. Fue mi proyecto final de Programación Web.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://github.com/Jeampiere14/servicios-generales-web">Ver el código</a></article>
+        <article class="in"><h3>Sistemas distribuidos en Java</h3><p>Un banco cliente-servidor, un chat entre sedes y un servicio remoto de cálculo.</p><div class="tags"><span>Java RMI</span><span>Sockets</span><span>MySQL</span></div><a href="https://github.com/Jeampiere14/sistemas-distribuidos-java">Ver el código</a></article>
+        <article class="in"><h3>Seguridad en Java</h3><p>Un generador de hash SHA-1 y SHA-256, y un programa de análisis de riesgos y amenazas.</p><div class="tags"><span>Java</span><span>Swing</span><span>Ciberseguridad</span></div><a href="https://github.com/Jeampiere14/seguridad-java">Ver el código</a></article>
+        <article class="in"><h3>Generador de memes</h3><p>Descarga una plantilla al azar desde una API y le escribe la frase que elijas.</p><div class="tags"><span>Python</span><span>Pillow</span><span>API</span></div><a href="https://github.com/Jeampiere14/generador_memes">Ver el código</a></article>
+      </div>
+    </section>
+
+    <section id="formacion">
+      <h2>Formación</h2>
+      <dl>
+        <dt>2019 – hoy</dt><dd>Ingeniería de Sistemas e Informática<span>Universidad Tecnológica del Perú, 10.º ciclo</span></dd>
+        <dt>2026</dt><dd>Cybersecurity Extreme Week 9<span>Laboratorios prácticos con Kali Linux</span></dd>
+        <dt>Abril 2025</dt><dd>Introduction to Cybersecurity<span>Cisco Networking Academy</span></dd>
+        <dt>2024</dt><dd>Asistente de Docencia en Algoritmos<span>UTP</span></dd>
+        <dt>2024</dt><dd>Excel Intermedio<span>UTP</span></dd>
+        <dt>2023</dt><dd>Miembro estudiantil de IEEE</dd>
+      </dl>
+    </section>
+
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <dl>
+        <dt>Redes y soporte</dt><dd>Cableado, configuración de equipos de internet y cable, VLAN, subredes, Cisco Packet Tracer, Windows y Linux</dd>
+        <dt>Ciberseguridad</dt><dd>Fundamentos de hacking ético, Kali Linux, gestión de riesgos informáticos</dd>
+        <dt>Desarrollo</dt><dd>Java, JavaScript, HTML, CSS, SQL, GDScript y Python básico</dd>
+        <dt>Herramientas</dt><dd>Git y GitHub, VS Code, NetBeans, Power BI, Excel, WordPress</dd>
+        <dt>Idiomas</dt><dd>Español nativo, inglés básico (lectura técnica)</dd>
+        <dt>Licencia</dt><dd>Conducir A-I</dd>
+      </dl>
+    </section>
+  </main>
+</div>
+
+<div id="contacto">
+  <img src="foto-contacto.jpg" alt="Jeampiere con saco negro entre luces verdes" width="1376" height="768" loading="lazy">
+  <div class="txt">
+    <h2>Hablemos</h2>
+    <p>Escríbeme por trabajo, prácticas o colaboraciones.</p>
+    <p class="mail" id="mail">jeampiererojasgarate@gmail.com</p>
+    <div class="row"><a class="btn hot" href="mailto:jeampiererojasgarate@gmail.com">Enviar correo</a><button class="btn" id="copy" aria-live="polite">Copiar correo</button></div>
+    <div class="redes"><a href="https://www.linkedin.com/in/jeampiererojas/">LinkedIn</a><a href="https://github.com/Jeampiere14">GitHub</a><a href="https://www.youtube.com/channel/UCTi5TAU3HB1DygdvsNQm7Sg">YouTube</a><a href="https://www.instagram.com/jedam.hacks/">Instagram</a></div>
+  </div>
+</div>
+<footer>Jeampiere Jhon Rojas Gárate, Arequipa, 2026</footer>
+
+<script>{
+const $=i=>document.getElementById(i),s=$('shots');
+const go=d=>s.scrollBy({left:d*s.clientWidth*.86,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
+s.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();go(d)}};
+$('copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText($('mail').textContent);b.textContent='Correo copiado'}catch{b.textContent='Cópialo arriba'}setTimeout(()=>b.textContent='Copiar correo',2500)};
+const ls=[...document.querySelectorAll('aside nav a')],ts=ls.map(a=>$(a.hash.slice(1)));
+const spy=()=>{let k=0;ts.forEach((t,i)=>{if(t.getBoundingClientRect().top<innerHeight*.35)k=i});ls.forEach((a,i)=>a.classList.toggle('on',i===k))};
+addEventListener('scroll',spy,{passive:true});spy();
+}</script>
+</body>
+</html>
